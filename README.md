@@ -19,4 +19,4 @@
 </div>
 <br/>
 
-💻 Profissional em TI com experiência em Power BI, PostgreSQL e PHP. Apaixonado por cibersegurança e automação de processos, sempre buscando novas oportunidades para aprender e crescer no campo da tecnologia.
+💻 Profissional em TI com experiência em Cibersegurança Power BI.
