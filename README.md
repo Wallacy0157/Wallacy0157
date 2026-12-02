@@ -1,50 +1,30 @@
-<!-- Banner de Topo -->
-<div align="center">
-  <img src="https://vercel.app" width="100%" />
-</div>
+# Olá, eu sou o Wallacy William 👋
 
-<!-- Badges de Contato -->
-<div align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com" target="_blank">
-    <img src="https://shields.io" alt="Instagram" />
-  </a>
-</div>
+**Profissional em TI | Cibersegurança, Automação & Análise de Dados**
 
-<br/>
+🔗 **Conecte-se comigo:** [LinkedIn](https://linkedin.com) • [Instagram](https://instagram.com)
+
+---
 
 ### 👨‍💻 Sobre mim
-Profissional de Tecnologia da Informação com foco em **Cibersegurança**, **Automação de Testes** e **Análise de Dados (Power BI)**. Desenvolvimento de ferramentas para auditoria, validação de segurança e monitoramento de infraestrutura.
+
+Profissional de Tecnologia da Informação com foco em **Cibersegurança**, **Automação de Testes** e **Análise de Dados (Power BI)**. Atuo no desenvolvimento de scripts e ferramentas voltadas para auditoria, validação de segurança e monitoramento de infraestrutura.
 
 ---
 
 ### 🛡️ Tecnologias & Ferramentas
 
-**Cibersegurança, Automação & Dados**
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
-
-**Desenvolvimento Web & Software**
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+| Área | Tecnologias |
+| :--- | :--- |
+| **Cibersegurança & Automação** | Python • Bash / Batch • VBScript |
+| **Dados & Banco de Dados** | Power BI • MySQL |
+| **Desenvolvimento Web & Software** | JavaScript • Java • C# • PHP • HTML5 • CSS3 |
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 🚀 Projetos em Destaque
 
-<div align="center">
-  <img height="170em" src="https://vercel.app" />
-  <img height="170em" src="https://vercel.app" />
-</div>
+* **[Agente de Reconhecimento Unificado Avançado](https://github.com)** — Centraliza módulos de reconhecimento, testes técnicos e auditoria operacional em um único painel (`Python`).
+* **[Validador de Credenciais](https://github.com)** — Ferramenta para verificação e auditoria de credenciais padrão ou fracas em múltiplos IPs (`Python`).
+* **[Firewall Test Script](https://github.com)** — Script automatizado para testes de regras e validação de bloqueios em firewall (`Batchfile`).
+* **[SafeCheck](https://github.com)** — Aplicação voltada para checagem e validação de segurança (`JavaScript`).
