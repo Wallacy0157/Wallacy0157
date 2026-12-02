@@ -12,7 +12,8 @@ Profissional de Tecnologia da Informação com experiência prática no **Tribun
 
 * 🏆 **Destaque:** Premiado em **Inovação em Defesa (IA)** pela idealização e desenvolvimento de um Agente de Inteligência Artificial voltado para detecção e resposta automatizada a incidentes de cibersegurança (DevSecOps).
 * 🎓 **Formação:** Bacharelado em Ciências da Computação pela Universidade Católica de Brasília (UCB).
-* 📜 **Certificação:** Microsoft Security, Compliance, and Identity Fundamentals (SC-900).
+* 📜 **Certificação Principal:** Microsoft Security, Compliance, and Identity Fundamentals (**SC-900**).
+* 🏅 **Formações Complementares:** Trilha Analista de Cibersegurança Júnior (*Cisco*) • Controles CIS & IA (*ENAP*) • Defesa Cibernética IDS/IPS (*IBSEC*) • Cloud (*AWS*).
 
 ---
 
