@@ -30,13 +30,13 @@ Profissional de Tecnologia da Informação com experiência prática no **Tribun
 
 ### 🚀 Projetos em Destaque no GitHub
 
-* **[Agente de Reconhecimento Unificado Avançado](https://github.com)**
+* **[Agente de Reconhecimento Unificado Avançado](https://github.com/Wallacy0157/Agente-de-Reconhecimento-Unificado-Avancado)**
   Centraliza módulos de reconhecimento, testes técnicos, auditoria e apoio operacional em um único painel (`Python`).
-* **[Validador de Credenciais](https://github.com)**
+* **[Validador de Credenciais](https://github.com/Wallacy0157/Validador-De-Credenciais)**
   Ferramenta desenvolvida para testes de segurança e auditoria automatizada de credenciais padrão ou fracas em múltiplos IPs (`Python`).
-* **[Firewall Test Script](https://github.com)**
+* **[Firewall Test Script](https://github.com/Wallacy0157/Firewall-Test-Script)**
   Script de automação para validação de regras, bloqueios e comportamento de firewall (`Batchfile`).
-* **[SafeCheck](https://github.com)**
+* **[SafeCheck](https://github.com/Wallacy0157/SafeCheck)**
   Solução voltada para checagem e validação de segurança (`JavaScript`).
 
 ---
